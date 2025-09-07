@@ -6,7 +6,7 @@
     <title>Riley James</title>
     <link rel="stylesheet"  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
     <link rel="stylesheet"  href="css/style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans&family=Bodoni+Moda+SC&family=Cardo&display=swap" rel="stylesheet">
 </head>
 <body>
     <nav>
@@ -16,12 +16,12 @@
 
     <header>
         <h1>Riley James</h1>
-        <img src="images/headshot.jpg" alt="headshot" width="150">
+        <img src="images/headshot.jpg" alt="headshot" width="120">
     </header>
 
-    <p>a: 259 Barber St, Athens, GA 30601 &#x2741; p: 916-335-1064 &#x2741; e: r.james@uga.edu</p>
-    <p>Newly graduated Electrical Engineer with experience in energy efficiency, sustainability, and renewable energy systems.<br>
-        Dedicated to applying technical expertise and interdisciplinary background to help advance clean energy initiatives</p>
+    <p class="address">a: 259 Barber St, Athens, GA 30601 &#x2741; p: 916-335-1064 &#x2741; e: r.james@uga.edu</p>
+    <p class="tagline">Newly graduated Electrical Engineer with experience in energy efficiency, sustainability, and renewable energy systems.<br>
+        Dedicated to applying technical expertise and interdisciplinary background to help advance clean energy initiatives.</p>
 
     <hr>
 
@@ -66,32 +66,34 @@
 
     <section>
         <h2>Projects</h2>
-        <div>
-            <h3>Audio Car</h3>
-            <img src="images/proj_img1.jpg" alt="audio car" width="150">
-            <ul>
-                <li>Car that reacts to only specific audio frequencies</li>
-                <li>Circuits Built: Bandpass Filter, ADC</li>
-                <li>Language Used: C+</li>
-            </ul>
-        </div>
-        <div>
-            <h3>3D Sprite</h3>
-            <img src="images/proj_img2.jpg" alt="sprite" width="150">
-            <ul>
-                <li>3D sprite that follows a human around a room</li>
-                <li>Hardware Used: AI Raspberry Pi Camera, Tilt Shift Servo Motors</li>
-                <li>Language Used: Python</li>
-            </ul>
-        </div>
-        <div>
-            <h3>Fake Window</h3>
-            <img src="images/proj_img3.jpg" alt="window sensors" width="220">
-            <ul>
-                <li>LED display that mimics the outside light and color temperature</li>
-                <li>Sensors Used: LDR, RGB Color Temperature</li>
-                <li>Language Used: Python</li>
-            </ul>
+        <div class="three-col">
+            <div class="card">
+                <h3>Audio Car</h3>
+                <img src="images/proj_img1.jpg" alt="audio car" width="100%">
+                <ul>
+                    <li>Car that reacts to only specific audio frequencies</li>
+                    <li>Circuits Built: Bandpass Filter, ADC</li>
+                    <li>Language Used: C+</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Fake Window</h3>
+                <img src="images/proj_img3.jpg" alt="window sensors" width="100%">
+                <ul>
+                    <li>LED display that mimics the outside light and color temperature</li>
+                    <li>Sensors Used: LDR, RGB Color Temperature</li>
+                    <li>Language Used: Python</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>3D Sprite</h3>
+                <img src="images/proj_img2.jpg" alt="sprite">
+                <ul>
+                    <li>3D sprite that follows a human around a room</li>
+                    <li>Hardware Used: AI Raspberry Pi Camera, Tilt Shift Servo Motors</li>
+                    <li>Language Used: Python</li>
+                </ul>
+            </div>
         </div>
     </section>
 
