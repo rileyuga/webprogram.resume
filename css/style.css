@@ -26,6 +26,7 @@ footer {
 	background-color: #b6c2be;
 	display: flex;
   flex-direction: column;
+  justify-content: center;
   align-items: center;
   padding: 1% 5% 2% 5%;
   margin-top: 2%;
